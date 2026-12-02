@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-01T08:28:56.059626+01:00",
+  "updated_at": "2026-12-02T07:14:58.569312+01:00",
   "files": [
+    {
+      "filename": "obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0022_2026-12-02_07-14_dostava.csv",
+      "url": "pricelists/arhiva/obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0022_2026-12-02_07-14_dostava.csv",
+      "date": "2026-12-02",
+      "kind": "dostava"
+    },
+    {
+      "filename": "obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0022_2026-12-02_07-14_cjenik.csv",
+      "url": "pricelists/arhiva/obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0022_2026-12-02_07-14_cjenik.csv",
+      "date": "2026-12-02",
+      "kind": "proizvodi"
+    },
     {
       "filename": "obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0021_2026-12-01_07-32_dostava.csv",
       "url": "pricelists/arhiva/obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0021_2026-12-01_07-32_dostava.csv",
