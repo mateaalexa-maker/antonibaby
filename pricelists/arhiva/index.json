@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-04T07:13:56.650931+01:00",
+  "updated_at": "2026-12-07T16:18:51.203596+01:00",
   "files": [
+    {
+      "filename": "obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0025_2026-12-07_16-18_dostava.csv",
+      "url": "pricelists/arhiva/obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0025_2026-12-07_16-18_dostava.csv",
+      "date": "2026-12-07",
+      "kind": "dostava"
+    },
+    {
+      "filename": "obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0025_2026-12-07_16-18_cjenik.csv",
+      "url": "pricelists/arhiva/obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0025_2026-12-07_16-18_cjenik.csv",
+      "date": "2026-12-07",
+      "kind": "proizvodi"
+    },
     {
       "filename": "obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0024_2026-12-04_06-23_dostava.csv",
       "url": "pricelists/arhiva/obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0024_2026-12-04_06-23_dostava.csv",
@@ -239,30 +251,6 @@
       "filename": "obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0005_2026-11-09_06-14_cjenik.csv",
       "url": "pricelists/arhiva/obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0005_2026-11-09_06-14_cjenik.csv",
       "date": "2026-11-09",
-      "kind": "proizvodi"
-    },
-    {
-      "filename": "obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0004_2026-11-06_06-05_dostava.csv",
-      "url": "pricelists/arhiva/obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0004_2026-11-06_06-05_dostava.csv",
-      "date": "2026-11-06",
-      "kind": "dostava"
-    },
-    {
-      "filename": "obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0004_2026-11-06_06-05_cjenik.csv",
-      "url": "pricelists/arhiva/obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0004_2026-11-06_06-05_cjenik.csv",
-      "date": "2026-11-06",
-      "kind": "proizvodi"
-    },
-    {
-      "filename": "obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0003_2026-11-05_06-07_dostava.csv",
-      "url": "pricelists/arhiva/obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0003_2026-11-05_06-07_dostava.csv",
-      "date": "2026-11-05",
-      "kind": "dostava"
-    },
-    {
-      "filename": "obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0003_2026-11-05_06-07_cjenik.csv",
-      "url": "pricelists/arhiva/obrt_Ulica-Mate-Vladica-163-Makarska_AB01_0003_2026-11-05_06-07_cjenik.csv",
-      "date": "2026-11-05",
       "kind": "proizvodi"
     }
   ]
