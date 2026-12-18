@@ -54,17 +54,17 @@
     },
     {
       "code": "AB-004",
-      "hr": "Tetra prekrivač",
-      "en": "Muslin blanket",
+      "hr": "Oblačić za kupanje",
+      "en": "Baby bath set",
       "brand": "Antoni Baby",
       "unit": "kom",
-      "price_eur": 30,
-      "anchor_eur": 30,
+      "price_eur": 48,
+      "anchor_eur": 48,
       "barcode": null,
       "availability": "nedostupno",
       "special_sale": false,
       "special_sale_name": "",
-      "image": "DSCF0674.jpg"
+      "image": "oblacic-za-kupanje.jpg"
     },
     {
       "code": "AB-005",
